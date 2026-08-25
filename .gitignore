@@ -1,0 +1,20 @@
+# Build output
+build/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+
+# VS Code (keep tasks.json)
+.vscode/*
+!.vscode/tasks.json
+
+# VS personal settings
+*.vssettings

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{D1F2E4A5-5B6C-4E8A-B6C3-3A7B9C1E5F2D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\app">
+      <UniqueIdentifier>{4E8AB6C3-3A7B-49C1-E5F2-D41D25B6C7E8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\hwid">
+      <UniqueIdentifier>{9C1E5F2D-4E8A-4B6C-A3A7-B9D1F2E45B6C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\platform">
+      <UniqueIdentifier>{5F2D4E8A-B6C3-43A7-B9C1-E1D2F45B6C7A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\utils">
+      <UniqueIdentifier>{B6C33A7B-9C1E-45F2-D4E8-A15B26C7E8D1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\console.cpp">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\report.cpp">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hwid\collect.cpp">
+      <Filter>src\hwid</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hwid\cpu.cpp">
+      <Filter>src\hwid</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hwid\devices.cpp">
+      <Filter>src\hwid</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hwid\firmware.cpp">
+      <Filter>src\hwid</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hwid\network.cpp">
+      <Filter>src\hwid</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hwid\os.cpp">
+      <Filter>src\hwid</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hwid\smbios.cpp">
+      <Filter>src\hwid</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hwid\storage.cpp">
+      <Filter>src\hwid</Filter>
+    </ClCompile>
+    <ClCompile Include="src\platform\registry.cpp">
+      <Filter>src\platform</Filter>
+    </ClCompile>
+    <ClCompile Include="src\utils\hash.cpp">
+      <Filter>src\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="src\utils\strings.cpp">
+      <Filter>src\utils</Filter>
+    </ClCompile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ClInclude Include="src\app\console.hpp">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\report.hpp">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hwid\hwid.hpp">
+      <Filter>src\hwid</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hwid\smbios.hpp">
+      <Filter>src\hwid</Filter>
+    </ClInclude>
+    <ClInclude Include="src\platform\registry.hpp">
+      <Filter>src\platform</Filter>
+    </ClInclude>
+    <ClInclude Include="src\utils\hash.hpp">
+      <Filter>src\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="src\utils\strings.hpp">
+      <Filter>src\utils</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
